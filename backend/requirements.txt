@@ -1,0 +1,21 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+
+# LangChain ecosystem
+langchain
+langchain-core
+langchain-community
+langchain-chroma
+
+# Vector store
+chromadb
+
+# Embeddings / LLM
+sentence-transformers
+torch
+ollama
+
+# Document processing
+unstructured
